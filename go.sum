@@ -1,2 +1,4 @@
 github.com/mniokok/FBB/src/fbbd v0.0.0-20261219154844-61eba3e0bc2d h1:LlatUuBoO1Bxslm3IaWQWNVMcN32KJKcDtn5DhnAyrc=
 github.com/mniokok/FBB/src/fbbd v0.0.0-20261219154844-61eba3e0bc2d/go.mod h1:Qw22z9YCMejmPMGE8NE7CAJIvfjmyGAppxhUuvlN+VY=
+github.com/mniokok/fbb-server v0.0.0-20261219160814-29f3c277fd32 h1:nIQ7aN72jYc2JoSWQ/LKgPF5EOUkyLGpHDA41q2jbN0=
+github.com/mniokok/fbb-server v0.0.0-20261219160814-29f3c277fd32/go.mod h1:BeNNFAyu9q8ElSvFMc5fhdnJwMte+ghomFT8DSMLBRA=

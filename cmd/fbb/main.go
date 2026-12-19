@@ -12,7 +12,7 @@ import (
 	"log"
 	"os"
 
-	"github.com/mniokok/FBB/src/fbbd"
+	"github.com/mniokok/fbb-server"
 )
 
 type hopConfig struct {
